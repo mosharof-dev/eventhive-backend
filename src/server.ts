@@ -1,15 +1,16 @@
-import express from "express";
+import app from "./app";
+import config from "./config";
 
-const app = express();
+const startServer = async (): Promise<void> => {
+  try {
+    // Phase 2: Database initialization (initDB) will run here before listening
+    app.listen(config.port, () => {
+      console.log(`EventHive server is running on port ${config.port}`);
+    });
+  } catch (error) {
+    console.error("Failed to start server:", error);
+    process.exit(1);
+  }
+};
 
-app.use(express.json());
-
-app.get("/", (req, res) => {
-  res.send("EventHive Server is Running!");
-});
-
-const PORT = 5000;
-
-app.listen(PORT, () => {
-  console.log(`Server running on port ${PORT}`);
-});
+startServer();
