@@ -32,8 +32,19 @@ if (process.env.VERCEL) {
 app.get("/", (_req: Request, res: Response) => {
   res.status(200).json({
     success: true,
-    message: "EventHive API is running",
-    data: null,
+    message: "Welcome to EventHive API",
+    data: {
+      service: "EventHive Event & Ticket Booking API",
+      version: "1.0.0",
+      status: "healthy",
+      author: "Md Mosharof",
+      api_base: "/api/v1",
+      endpoints: {
+        auth: "/api/v1/auth",
+        events: "/api/v1/events",
+        bookings: "/api/v1/bookings",
+      },
+    },
   });
 });
 

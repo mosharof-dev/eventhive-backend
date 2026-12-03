@@ -7,7 +7,7 @@ A scalable, modular RESTful backend API for managing community events, real-time
 ## 🔗 Project Links
 
 - **GitHub Repository:** https://github.com/mosharof-dev/eventhive-backend
-- **Live Deployment URL:** `https://your-live-deployment-url.onrender.com` *(Replace after deploying)*
+- **Live Deployment URL:** https://eventhive-backend-amber.vercel.app
 - **Technical Interview Video:** `https://youtu.be/your-video-link` *(Replace with public YouTube Unlisted / Google Drive link)*
 
 ---
